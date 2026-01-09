@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "258023370208",
+    "project_id": "reconstruct-calender",
+    "storage_bucket": "reconstruct-calender.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258023370208:android:c61625ad20b85c37a14f85",
+        "android_client_info": {
+          "package_name": "com.calendar.fotoday"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "258023370208-7k6svgqtdudskulolu8pknksqg9htd96.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.calendar.fotoday",
+            "certificate_hash": "143064b66b5786ac10e548c1a25c656a742a3bde"
+          }
+        },
+        {
+          "client_id": "258023370208-5hnebs6spk66ji8p120akfnb59rk2eq9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtrVMKMFtcXeyGJUXPf6dvvHPaHZmIBTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "258023370208-5hnebs6spk66ji8p120akfnb59rk2eq9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "258023370208-u8l0jkqm11p4rjrhm019fe4c0it8v6ap.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.calendar.fotoday"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
